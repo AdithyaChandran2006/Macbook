@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacBook M5 - Scrollytelling Showcase</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Premium Loading Overlay -->
+    <div class="loading-overlay">
+        <div class="loader"></div>
+        <div class="loading-text">Loading 0%</div>
+    </div>
+
+    <!-- Apple-style Fixed Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-logo">
+                <!-- Simple minimal text logo or Apple icon representation -->
+                <svg width="15" height="18" viewBox="0 0 17 20" fill="currentColor" style="vertical-align: middle; margin-right: 4px;">
+                    <path d="M15.03 10.62c-.03-2.19 1.79-3.24 1.87-3.29-1.02-1.49-2.61-1.69-3.17-1.74-1.34-.14-2.63.79-3.31.79-.68 0-1.74-.77-2.87-.75-1.48.02-2.85.86-3.61 2.18-1.54 2.68-.39 6.64 1.1 8.8 0.73 1.05 1.59 2.23 2.73 2.19 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.86.69 1.17-.02 1.94-1.07 2.67-2.12 0.84-1.23 1.19-2.43 1.21-2.49-.03-.01-2.32-.89-2.35-3.52zM12.44 3.7c0.6-0.73 1.01-1.75 0.9-2.77-0.88 0.04-1.94 0.59-2.58 1.34-0.56 0.65-1.05 1.69-0.92 2.69 0.98 0.08 1.98-.51 2.6-1.26z"/>
+                </svg>
+                MacBook M5
+            </a>
+            <ul class="navbar-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#design">Design</a></li>
+                <li><a href="#performance">Performance</a></li>
+                <li><a href="#m5-grid">M5 Chip</a></li>
+                <li><a href="#specs">Specs</a></li>
+                <li><a href="#buy">Buy</a></li>
+            </ul>
+            <a href="#buy" class="navbar-cta">Explore MacBook M5</a>
+        </div>
+    </nav>
+
+    <!-- Main Scrollytelling Section -->
+    <div class="scroll-container">
+        <div class="canvas-container">
+            <!-- Ambient Glow Overlay behind the laptop -->
+            <div class="ambient-glow"></div>
+
+            <!-- Sticky Canvas Elements (Cross-fading) -->
+            <canvas id="canvas-opening" width="1920" height="1080"></canvas>
+            <canvas id="canvas-transition" width="1920" height="1080"></canvas>
+
+            <!-- Text Content Overlays -->
+            <div class="overlay-container">
+                
+                <!-- Beat 1: Hero Intro (0% - 15%) -->
+                <div class="story-beat beat-center" id="beat-hero">
+                    <h1 class="headline-huge">MacBook M5</h1>
+                    <h2 class="headline-sub accent-text-blue">Power, reimagined.</h2>
+                    <p class="body-lead">The next generation of Apple silicon, engineered to redefine performance and efficiency.</p>
+                    <div class="scroll-indicator">
+                        <span>Scroll to begin</span>
+                        <div class="scroll-indicator-mouse">
+                            <div class="scroll-indicator-wheel"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beat 2: Engineering Reveal (15% - 40%) -->
+                <div class="story-beat beat-left" id="beat-reveal">
+                    <div class="story-card">
+                        <h2 class="headline-sub">Engineered beyond expectations.</h2>
+                        <p class="body-lead">Every component is designed around Apple silicon for extraordinary speed, efficiency, and reliability.</p>
+                        <div class="bullet-points">
+                            <div class="bullet-item">
+                                <span class="bullet-icon"></span>
+                                <span class="bullet-text">From the aluminum enclosure to the unified architecture, precision drives every detail.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beat 3: M5 Chip & Performance (40% - 65%) -->
+                <div class="story-beat beat-right" id="beat-m5">
+                    <div class="story-card">
+                        <h2 class="headline-sub">The power of <span class="accent-text-m5">M5</span>.</h2>
+                        <p class="body-lead">Next-generation CPU and GPU performance enables effortless multitasking and advanced computing.</p>
+                        <div class="bullet-points">
+                            <div class="bullet-item">
+                                <span class="bullet-icon"></span>
+                                <span class="bullet-text">Advanced Neural Engine accelerates complex AI workloads.</span>
+                            </div>
+                            <div class="bullet-item">
+                                <span class="bullet-icon"></span>
+                                <span class="bullet-text">Unified memory architecture keeps everything flowing seamlessly.</span>
+                            </div>
+                            <div class="bullet-item">
+                                <span class="bullet-icon"></span>
+                                <span class="bullet-text">Built for creators, developers, and professionals.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beat 4: Display & Intelligence (65% - 85%) -->
+                <div class="story-beat beat-left" id="beat-display">
+                    <div class="story-card">
+                        <h2 class="headline-sub">Immersive from every angle.</h2>
+                        <p class="body-lead">Liquid Retina technology delivers stunning color accuracy, extreme dynamic range, and photorealistic detail.</p>
+                        <div class="bullet-points">
+                            <div class="bullet-item">
+                                <span class="bullet-icon"></span>
+                                <span class="bullet-text">Spatial audio creates a rich, expansive listening experience.</span>
+                            </div>
+                            <div class="bullet-item">
+                                <span class="bullet-icon"></span>
+                                <span class="bullet-text">Intelligent image processing enhances every call, meeting, and creative workflow.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- M5 Chip Bento Grid Section -->
+    <section class="m5-grid-section" id="m5-grid">
+        <div class="m5-grid-header">
+            <h2 class="headline-sub">M5 Chip. <span class="accent-text-m5">A massive leap in intelligence.</span></h2>
+            <p class="body-lead">The first Apple silicon engineered specifically to power local agentic workflows, advanced AI generation, and extreme multithreaded performance.</p>
+        </div>
+        <div class="m5-grid-container">
+            <!-- Card 1: AI Engine -->
+            <div class="bento-card col-2">
+                <div>
+                    <h3 class="bento-card-title">24-Core Neural Engine</h3>
+                    <p class="bento-card-desc">Supercharges on-device intelligence, agentic coding systems, and multi-modal models. Built to run high-throughput LLMs locally with zero latency, accelerating machine learning workloads by up to 4x compared to prior architectures.</p>
+                </div>
+                <div class="chip-graphic-container">
+                    <div class="m5-chip-visual">
+                        <div class="pin pin-top" style="left: 20px;"></div>
+                        <div class="pin pin-top" style="left: 40px;"></div>
+                        <div class="pin pin-top" style="left: 60px;"></div>
+                        <div class="pin pin-top" style="left: 80px;"></div>
+                        <div class="pin pin-top" style="left: 100px;"></div>
+                        
+                        <div class="pin pin-bottom" style="left: 20px;"></div>
+                        <div class="pin pin-bottom" style="left: 40px;"></div>
+                        <div class="pin pin-bottom" style="left: 60px;"></div>
+                        <div class="pin pin-bottom" style="left: 80px;"></div>
+                        <div class="pin pin-bottom" style="left: 100px;"></div>
+                        
+                        <div class="pin pin-left" style="top: 20px;"></div>
+                        <div class="pin pin-left" style="top: 40px;"></div>
+                        <div class="pin pin-left" style="top: 60px;"></div>
+                        <div class="pin pin-left" style="top: 80px;"></div>
+                        <div class="pin pin-left" style="top: 100px;"></div>
+                        
+                        <div class="pin pin-right" style="top: 20px;"></div>
+                        <div class="pin pin-right" style="top: 40px;"></div>
+                        <div class="pin pin-right" style="top: 60px;"></div>
+                        <div class="pin pin-right" style="top: 80px;"></div>
+                        <div class="pin pin-right" style="top: 100px;"></div>
+                    </div>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Card 2: 3nm process -->
+            <div class="bento-card">
+                <div>
+                    <h3 class="bento-card-title">Next-Gen 3nm Process</h3>
+                    <p class="bento-card-desc">Features increased transistor density to deliver blazing-fast computation while reducing thermal load and overall energy usage.</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Card 3: Fanless thermal efficiency -->
+            <div class="bento-card">
+                <div>
+                    <h3 class="bento-card-title">Fanless & Silent</h3>
+                    <p class="bento-card-desc">Stays completely silent, even when running full-scale Docker clusters, rendering 3D graphics, or compiling heavy codebases.</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Card 4: GPU ray tracing -->
+            <div class="bento-card col-2">
+                <div>
+                    <h3 class="bento-card-title">Dynamic Caching GPU</h3>
+                    <p class="bento-card-desc">Allocates local memory in real time so only the exact amount of memory needed is used for each graphics task. Enables hardware-accelerated ray tracing and mesh shading for realistic lighting and fluid render frames.</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Card 5: Unified Memory -->
+            <div class="bento-card">
+                <div>
+                    <h3 class="bento-card-title">128GB Unified Memory</h3>
+                    <p class="bento-card-desc">Up to 400GB/s bandwidth with ultra-low latency. Keep massive models, media timelines, and dev environments loaded in memory at once.</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Card 6: Battery -->
+            <div class="bento-card col-2">
+                <div>
+                    <h3 class="bento-card-title">24-Hour Battery Life</h3>
+                    <p class="bento-card-desc">High-efficiency cores and smart power distribution let you compile, design, and run demanding workloads anywhere, all day, without needing a charger.</p>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+    </section>
+
+    <!-- Technical Specs Section -->
+    <section class="specs-section" id="specs">
+        <div class="specs-container">
+            <div class="specs-title">
+                <h2 class="headline-sub">Technical Specifications</h2>
+                <p class="body-lead" style="margin-top: 10px;">MacBook M5 in every detail.</p>
+            </div>
+            <div class="specs-table">
+                <div class="specs-row">
+                    <div class="specs-label">Chip</div>
+                    <div class="specs-value">
+                        <strong>Apple M5 Chip</strong>
+                        <ul>
+                            <li>8-core CPU with 4 performance cores and 4 efficiency cores</li>
+                            <li>10-core GPU with hardware-accelerated ray tracing</li>
+                            <li>24-core Neural Engine for advanced AI operations</li>
+                            <li>400GB/s memory bandwidth</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="specs-row">
+                    <div class="specs-label">Display</div>
+                    <div class="specs-value">
+                        <strong>Liquid Retina XDR display</strong>
+                        <ul>
+                            <li>14.2-inch (diagonal) Liquid Retina XDR display; 3024-by-1964 native resolution</li>
+                            <li>Up to 1000 nits sustained full-screen, 1600 nits peak brightness (HDR content)</li>
+                            <li>ProMotion technology for adaptive refresh rates up to 120Hz</li>
+                            <li>P3 wide color and True Tone technology</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="specs-row">
+                    <div class="specs-label">Memory</div>
+                    <div class="specs-value">
+                        Configurable to: 16GB, 32GB, 64GB, or 128GB unified memory
+                    </div>
+                </div>
+                <div class="specs-row">
+                    <div class="specs-label">Storage</div>
+                    <div class="specs-value">
+                        Configurable to: 512GB, 1TB, 2TB, 4TB, or 8TB SSD
+                    </div>
+                </div>
+                <div class="specs-row">
+                    <div class="specs-label">Battery & Power</div>
+                    <div class="specs-value">
+                        <ul>
+                            <li>Up to 24 hours Apple TV app movie playback</li>
+                            <li>Up to 16 hours wireless web</li>
+                            <li>70-watt-hour lithium-polymer battery</li>
+                            <li>70W or 96W USB-C Power Adapter; Fast-charge capable</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="specs-row">
+                    <div class="specs-label">Camera & Audio</div>
+                    <div class="specs-value">
+                        <ul>
+                            <li>12MP Center Stage camera with support for 1080p HD video</li>
+                            <li>High-fidelity six-speaker sound system with force-cancelling woofers</li>
+                            <li>Support for Spatial Audio and Dolby Atmos</li>
+                            <li>Studio-quality three-mic array with high signal-to-noise ratio</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="specs-row">
+                    <div class="specs-label">Ports & Expansion</div>
+                    <div class="specs-value">
+                        <ul>
+                            <li>MagSafe 3 charging port</li>
+                            <li>3.5 mm headphone jack with advanced support for high-impedance headphones</li>
+                            <li>Three Thunderbolt 5 (USB-C) ports with support for charging, DisplayPort, and transfer speeds up to 120Gb/s</li>
+                            <li>HDMI port and SDXC card slot</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section (Flows naturally under the sticky area) -->
+    <section class="cta-section" id="buy">
+        <div class="cta-glow"></div>
+        <h2 class="headline-huge">Built for tomorrow.</h2>
+        <h3 class="headline-sub" style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 30px;">
+            MacBook M5. The most advanced MacBook ever created.
+        </h3>
+        <div class="cta-buttons">
+            <a href="#" class="btn-primary">Explore MacBook M5</a>
+            <a href="#" class="btn-secondary">View technical specifications</a>
+        </div>
+        <p class="cta-microcopy">Designed for creators. Built for professionals. Ready for everything.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
